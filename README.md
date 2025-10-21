@@ -62,7 +62,7 @@ Hamiltonian path encontrada:
 
 ---
 
-## ⚙️ Como Executar o Projeto
+## Como Executar o Projeto
 
 ### 1. Requisitos
 - Python 3.8+
